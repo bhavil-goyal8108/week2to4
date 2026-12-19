@@ -1,0 +1,8 @@
+text = input("enter the text: ")
+
+count = 0
+for char in text:
+    if char in "aeiou":
+        count +=1
+
+print(f"vowels-> {count}")
